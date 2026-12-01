@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T07:22:36.942Z",
+  "generatedAt": "2026-12-01T19:21:44.446Z",
   "moeList": {
     "name": "2025—2028学年面向中小学生的全国性竞赛活动名单",
     "announcementUrl": "http://www.moe.gov.cn/srcsite/A29/202510/t20251029_1418393.html",
@@ -608,6 +608,20 @@
         }
       ],
       "updates": [
+        {
+          "date": "2026-11-30",
+          "title": "关于2026年“绿色生活 蓝色未...",
+          "url": "http://www.chinaeol.net/tzgga/202611/t20261130_1187755.shtml",
+          "source": "official",
+          "auto": true
+        },
+        {
+          "date": "2026-11-27",
+          "title": "关于2026年“Z世代”国际生态...",
+          "url": "http://www.chinaeol.net/tzgga/202611/t20261130_1187931.shtml",
+          "source": "official",
+          "auto": true
+        },
         {
           "date": "2026-11-27",
           "title": "生态环境部宣传教育中心2026...",
