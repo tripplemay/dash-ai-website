@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-24T08:52:14.316Z",
+  "generatedAt": "2026-12-01T08:53:48.068Z",
   "competitions": [
     {
       "slug": "nyaic",
@@ -4223,7 +4223,54 @@
       "nameZh": "“外研社杯”全国中学生外语素养大赛",
       "category": "humanities",
       "moeListIndex": 25,
-      "papers": []
+      "papers": [
+        {
+          "id": "fltrp-cup-2023-other-cdecbe",
+          "year": 2023,
+          "stage": "其他",
+          "grade": null,
+          "title": "2023年“外研社杯”全国中学生外语素养大赛_全国大学生比赛信息网-大学生比赛门户",
+          "files": [
+            {
+              "kind": "attachment",
+              "format": "png",
+              "fileKey": "files/papers/fltrp-cup/fltrp-cup-2023-other-cdecbe-attachment.png",
+              "size": 5002,
+              "sha256": "b1de32f681fc2c39cebf4b4b999df39f9cf6821ce03927121eea6baf5b34c9b8"
+            }
+          ],
+          "hasAnswer": false,
+          "source": {
+            "name": "bisai.172xiaoyuan.com",
+            "url": "http://bisai.172xiaoyuan.com/yingyujingsai/2023/0830/7927.html"
+          },
+          "auto": true,
+          "collectedAt": "2026-12-01"
+        },
+        {
+          "id": "fltrp-cup-2026-other-330520",
+          "year": 2026,
+          "stage": "其他",
+          "grade": null,
+          "title": "第23届“外研社杯”全国中学生外语素养大赛 地区赛赛制说明",
+          "files": [
+            {
+              "kind": "attachment",
+              "format": "png",
+              "fileKey": "files/papers/fltrp-cup/fltrp-cup-2026-other-330520-attachment.png",
+              "size": 20982,
+              "sha256": "db1f6d2da5623fefd2c395ed3a3128bc70db3f3f9fceeb8db94f77d24a2edd79"
+            }
+          ],
+          "hasAnswer": false,
+          "source": {
+            "name": "events.fltrp.com",
+            "url": "https://events.fltrp.com/c/2026-09-20/236667.shtml"
+          },
+          "auto": true,
+          "collectedAt": "2026-12-01"
+        }
+      ]
     },
     {
       "slug": "hs-innovation",
