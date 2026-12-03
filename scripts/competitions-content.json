@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T19:21:44.446Z",
+  "generatedAt": "2026-12-03T07:24:11.258Z",
   "moeList": {
     "name": "2025—2028学年面向中小学生的全国性竞赛活动名单",
     "announcementUrl": "http://www.moe.gov.cn/srcsite/A29/202510/t20251029_1418393.html",
@@ -1963,6 +1963,13 @@
         }
       ],
       "updates": [
+        {
+          "date": "2026-12-03",
+          "title": "CCF关于NOIP 2026申诉的通知",
+          "url": "https://www.noi.cn/xw/2026-12-03/953118.shtml",
+          "source": "official",
+          "auto": true
+        },
         {
           "date": "2026-11-26",
           "title": "NOIP2026全国青少年信息学奥林匹克联赛（四川赛区）通知",
@@ -4068,6 +4075,20 @@
       ],
       "updates": [
         {
+          "date": "2026-12-02",
+          "title": "关于公布“美丽中国”第七届少儿手绘地图大赛北京地区选拔赛获奖名单的通知",
+          "url": "https://www.pecmnr.cn/gjbt/works-detail.html?aid=5318844",
+          "source": "official",
+          "auto": true
+        },
+        {
+          "date": "2026-12-02",
+          "title": "获奖名单正式公布！事关“美丽中国”第七届全国少儿手绘地图大赛福建省赛",
+          "url": "https://www.pecmnr.cn/gjbt/works-detail.html?aid=5318843",
+          "source": "official",
+          "auto": true
+        },
+        {
           "date": "2026-11-25",
           "title": "非遗里的中国丨全国青少年优秀创意美术作品展暨2026“美丽中国”青少年创意美术作品评选颁奖典礼举行",
           "url": "https://www.pecmnr.cn/gjbt/works-detail.html?aid=5318803",
@@ -4462,6 +4483,13 @@
         }
       ],
       "updates": [
+        {
+          "date": "2026-12-03",
+          "title": "我会第六届理事会第四次全体会议暨学习党的二十届五中全会精神报告会在京举行",
+          "url": "https://www.hswh.org.cn/wzzx/hyzx/2026-12-03/101026.html",
+          "source": "official",
+          "auto": true
+        },
         {
           "date": "2026-10-29",
           "title": "我会南通教育研究基地举行“重走长征路，奋进新征程”纪念红军长征胜利90周年专题讲座",
