@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:23:12.941Z",
+  "generatedAt": "2026-12-06T07:25:54.531Z",
   "moeList": {
     "name": "2025—2028学年面向中小学生的全国性竞赛活动名单",
     "announcementUrl": "http://www.moe.gov.cn/srcsite/A29/202510/t20251029_1418393.html",
@@ -1963,6 +1963,13 @@
         }
       ],
       "updates": [
+        {
+          "date": "2026-12-06",
+          "title": "NOI冬令营2027缴费通知",
+          "url": "https://www.noi.cn/xw/2026-12-06/955314.shtml",
+          "source": "official",
+          "auto": true
+        },
         {
           "date": "2026-12-03",
           "title": "CCF关于NOIP 2026申诉的通知",
