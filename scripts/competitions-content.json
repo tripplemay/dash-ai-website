@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:26:40.819Z",
+  "generatedAt": "2026-12-08T19:24:22.788Z",
   "moeList": {
     "name": "2025—2028学年面向中小学生的全国性竞赛活动名单",
     "announcementUrl": "http://www.moe.gov.cn/srcsite/A29/202510/t20251029_1418393.html",
@@ -1984,6 +1984,13 @@
         }
       ],
       "updates": [
+        {
+          "date": "2026-12-08",
+          "title": "NOI冬令营2027第一课堂讲者介绍",
+          "url": "https://www.noi.cn/xw/2026-12-08/954619.shtml",
+          "source": "official",
+          "auto": true
+        },
         {
           "date": "2026-12-06",
           "title": "NOI冬令营2027缴费通知",
