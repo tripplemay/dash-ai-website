@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:53:48.068Z",
+  "generatedAt": "2026-12-08T08:54:08.805Z",
   "competitions": [
     {
       "slug": "nyaic",
@@ -5105,7 +5105,87 @@
       "nameZh": "“飞向北京·飞向太空”全国青少年航空航天模型教育竞赛活动",
       "category": "art-sports",
       "moeListIndex": 39,
-      "papers": []
+      "papers": [
+        {
+          "id": "feibei-aeromodel-2024-zongjuesai-71efc6",
+          "year": 2024,
+          "stage": "总决赛",
+          "grade": null,
+          "title": "2024年“飞向北京·飞向太空”航空航天模型教育（无人机项目）总决赛通知_竞赛_单位_青少年",
+          "files": [
+            {
+              "kind": "attachment",
+              "format": "jpg",
+              "fileKey": "files/papers/feibei-aeromodel/feibei-aeromodel-2024-zongjuesai-71efc6-attachment.jpg",
+              "size": 83972,
+              "sha256": "3971c2cee906f211cd23d8601fbe457ffd2891014297a69b3803db33870d8d00"
+            },
+            {
+              "kind": "attachment",
+              "format": "jpg",
+              "fileKey": "files/papers/feibei-aeromodel/feibei-aeromodel-2024-zongjuesai-71efc6-attachment2.jpg",
+              "size": 132804,
+              "sha256": "10b0ccd1c99c8714129c2b976d9b5045cdc4ceabbc56b9c71936f213b3cf7836"
+            },
+            {
+              "kind": "attachment",
+              "format": "jpg",
+              "fileKey": "files/papers/feibei-aeromodel/feibei-aeromodel-2024-zongjuesai-71efc6-attachment3.jpg",
+              "size": 118041,
+              "sha256": "e7edc602b2cd7c7aa7f89455eef548edb53e4a5ead37bdb4527b7ede109ff9ff"
+            },
+            {
+              "kind": "attachment",
+              "format": "jpg",
+              "fileKey": "files/papers/feibei-aeromodel/feibei-aeromodel-2024-zongjuesai-71efc6-attachment4.jpg",
+              "size": 126445,
+              "sha256": "8a4e7ca14743297ada4db24c2971ae97a2a714fe2570a429d6583c1011ba621b"
+            },
+            {
+              "kind": "attachment",
+              "format": "jpg",
+              "fileKey": "files/papers/feibei-aeromodel/feibei-aeromodel-2024-zongjuesai-71efc6-attachment5.jpg",
+              "size": 163687,
+              "sha256": "92029dce87601213c68b4bff1f71debb2c0fceedf99a129697fcc2cf06cd2d0d"
+            },
+            {
+              "kind": "attachment",
+              "format": "jpg",
+              "fileKey": "files/papers/feibei-aeromodel/feibei-aeromodel-2024-zongjuesai-71efc6-attachment6.jpg",
+              "size": 161021,
+              "sha256": "bc8f45f241e5fbc2660ac951d080549105a81f47944136ee7b03b89ae2ee3a5b"
+            },
+            {
+              "kind": "attachment",
+              "format": "jpg",
+              "fileKey": "files/papers/feibei-aeromodel/feibei-aeromodel-2024-zongjuesai-71efc6-attachment7.jpg",
+              "size": 144201,
+              "sha256": "b5bfa77112235226513ce9fcae7567eb45009e37b40e13988043f6c9e4db1831"
+            },
+            {
+              "kind": "attachment",
+              "format": "jpg",
+              "fileKey": "files/papers/feibei-aeromodel/feibei-aeromodel-2024-zongjuesai-71efc6-attachment8.jpg",
+              "size": 146751,
+              "sha256": "66b2efdab3d24724453dcfb6868884072a087ee50ef974c5b657cd8744bcce88"
+            },
+            {
+              "kind": "attachment",
+              "format": "png",
+              "fileKey": "files/papers/feibei-aeromodel/feibei-aeromodel-2024-zongjuesai-71efc6-attachment9.png",
+              "size": 287164,
+              "sha256": "248d13ceedcbb42f36f08d6cc7438513d23aa81897c9c78105c15af2ce4b46b3"
+            }
+          ],
+          "hasAnswer": false,
+          "source": {
+            "name": "www.sohu.com",
+            "url": "https://www.sohu.com/a/821977949_100125751"
+          },
+          "auto": true,
+          "collectedAt": "2026-12-08"
+        }
+      ]
     },
     {
       "slug": "traditional-sports",
