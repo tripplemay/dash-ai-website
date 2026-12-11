@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:54:08.805Z",
+  "generatedAt": "2026-12-11T20:52:45.872Z",
   "competitions": [
     {
       "slug": "nyaic",
@@ -3528,6 +3528,57 @@
           },
           "auto": true,
           "collectedAt": "2026-09-19"
+        },
+        {
+          "id": "noi-2026-other-2ba68e",
+          "year": 2026,
+          "stage": "其他",
+          "grade": null,
+          "title": "NOIP 2026获奖名单公示",
+          "files": [
+            {
+              "kind": "gallery",
+              "format": "png",
+              "fileKey": "files/papers/noi/noi-2026-other-2ba68e-gallery.png",
+              "size": 1049,
+              "sha256": "5f5dcaba7067cebb04e05101263c4e8f0eda489bc26ce29cb11f4170a790c948"
+            },
+            {
+              "kind": "gallery",
+              "format": "png",
+              "fileKey": "files/papers/noi/noi-2026-other-2ba68e-gallery2.png",
+              "size": 1338,
+              "sha256": "80ab2ca6b0ebf7a15fca31a9a87fc1c0c6b03a412a5f0992eff47bf1308090cc"
+            },
+            {
+              "kind": "gallery",
+              "format": "png",
+              "fileKey": "files/papers/noi/noi-2026-other-2ba68e-gallery3.png",
+              "size": 1555,
+              "sha256": "a4eac1cf1071c8952d08d4dcf1adee0f4686730556c677503709fbcd861fa2aa"
+            },
+            {
+              "kind": "gallery",
+              "format": "png",
+              "fileKey": "files/papers/noi/noi-2026-other-2ba68e-gallery4.png",
+              "size": 1586,
+              "sha256": "89a6e5002517b0598826920e0a07c36d3d4d1014204031433c0b4fe785cc6a57"
+            },
+            {
+              "kind": "gallery",
+              "format": "png",
+              "fileKey": "files/papers/noi/noi-2026-other-2ba68e-gallery5.png",
+              "size": 19256,
+              "sha256": "a20583c81805fe64f7fa210851ce29754af9d25fd6aa5a3225a9557529602513"
+            }
+          ],
+          "hasAnswer": false,
+          "source": {
+            "name": "名单公示",
+            "url": "https://www.noi.cn/hjmd/mdgs/2026/2026-12-11/956523.shtml"
+          },
+          "auto": true,
+          "collectedAt": "2026-12-11"
         }
       ]
     },
