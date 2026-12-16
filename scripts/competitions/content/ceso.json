@@ -4,6 +4,9 @@
   "description": "全国中学生地球科学奥林匹克竞赛（CESO）由中国科学技术协会主管，中国地震学会、中国地球物理学会主办，面向全国高中生，旨在普及地球科学知识、选拔国际地球科学奥林匹克竞赛（IESO）中国队。赛事按学年举办，分全国统一预赛与全国决赛：2025—2026学年预赛于2026年3月29日举行，决赛于2026年4月24—26日在山东青岛举办。竞赛涵盖地质学、地球物理学、气象学、海洋学、天文学等方向，注重理论与实践能力。适合对地球科学兴趣浓厚、学有余力的高中生，优秀选手可入选国家集训队并代表中国参加IESO。",
   "schedule": [],
   "updates": [
+    {"date": "2026-05-25", "title": "通知 关于警惕虚假地球科学奥赛网站等平台的公告 近期，我们发现有不法分子仿冒全国中学生地球科学奥林匹克竞赛（以下简称“地球科学奥... 2026-04-28", "url": "https://ceso.ssoc.org.cn/ceso-fake-website-warning/", "source": "official", "auto": true},
+    {"date": "2026-09-24", "title": "2026-09-24【地科奥赛选手风采】白易轩：地科奥赛——积极尝试，收获很多白易轩，北京大学2026级元培学院学生，高中就读于北京大学附属中学，20...", "url": "https://ceso.ssoc.org.cn/bai-yixuan-dike-aosai-jiji-changshi-shouhuo-henduo/", "source": "official", "auto": true},
+    {"date": "2026-09-24", "title": "2026-09-01中国代表队在第19届国际地球科学奥林匹克竞赛获佳绩2026年8月20日至27日，第19届国际地球科学奥林匹克竞赛（Inte...", "url": "https://ceso.ssoc.org.cn/%e4%b8%ad%e5%9b%bd%e4%bb%a3%e8%a1%a8%e9%98%9f%e5%9c%a8%e7%ac%ac19%e5%b1%8a%e5%9b%bd%e9%99%85%e5%9c%b0%e7%90%83%e7%a7%91%e5%ad%a6%e5%a5%a5%e6%9e%97%e5%8c%b9%e5%85%8b%e7%ab%9e%e8%b5%9b%e8%8e%b7%e4%bd%b3/", "source": "official", "auto": true},
     {"date": "2026-09-24", "title": "【地科奥赛选手风采】白易轩：地科奥赛——积极尝试，收获很多", "url": "https://ceso.ssoc.org.cn/news/shownews.php?lang=cn&id=674", "source": "official", "auto": true},
     {"date": "2026-09-24", "title": "【地科奥赛选手风采】杨秦越：地球科学竞赛与我", "url": "https://ceso.ssoc.org.cn/news/shownews.php?lang=cn&id=675", "source": "official", "auto": true},
     {"date": "2026-09-09", "title": "2018—2026年全国中学生地球科学奥赛真题及解析发布通知", "url": "https://ceso.ssoc.org.cn/saishigonggao/shownews.php?lang=cn&id=673", "summary": "发布历年真题及解析，供参赛学生和指导教师备考参考", "source": "official"},
