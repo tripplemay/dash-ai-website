@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:25:47.825Z",
+  "generatedAt": "2026-12-28T19:21:11.803Z",
   "moeList": {
     "name": "2025—2028学年面向中小学生的全国性竞赛活动名单",
     "announcementUrl": "http://www.moe.gov.cn/srcsite/A29/202510/t20251029_1418393.html",
@@ -1238,6 +1238,62 @@
       "schedule": [],
       "updates": [
         {
+          "date": "2026-12-24",
+          "title": "完全平带中非平庸能带拓扑的一般构造",
+          "url": "https://www.cps-net.org.cn/Home/Content/show/id/5951.do",
+          "source": "official",
+          "auto": true
+        },
+        {
+          "date": "2026-12-21",
+          "title": "物理-AI协同驱动的超导材料发现新方法",
+          "url": "https://www.cps-net.org.cn/Home/Content/show/id/5953.do",
+          "source": "official",
+          "auto": true
+        },
+        {
+          "date": "2026-12-17",
+          "title": "发现LaSc₂H₂₄近室温超导体",
+          "url": "https://www.cps-net.org.cn/Home/Content/show/id/5952.do",
+          "source": "official",
+          "auto": true
+        },
+        {
+          "date": "2026-12-08",
+          "title": "片上彩虹局域研究",
+          "url": "https://www.cps-net.org.cn/Home/Content/show/id/5957.do",
+          "source": "official",
+          "auto": true
+        },
+        {
+          "date": "2026-12-02",
+          "title": "实现无限层铜氧化物电子与空穴双向掺杂超导",
+          "url": "https://www.cps-net.org.cn/Home/Content/show/id/5954.do",
+          "source": "official",
+          "auto": true
+        },
+        {
+          "date": "2026-12-02",
+          "title": "双锥对撞点火：构建局域热斑可实现高效率高增益聚变",
+          "url": "https://www.cps-net.org.cn/Home/Content/show/id/5955.do",
+          "source": "official",
+          "auto": true
+        },
+        {
+          "date": "2026-11-26",
+          "title": "宽带激光与等离子体相互作用中超热电子反常增强机制",
+          "url": "https://www.cps-net.org.cn/Home/Content/show/id/5956.do",
+          "source": "official",
+          "auto": true
+        },
+        {
+          "date": "2026-11-20",
+          "title": "真空涨落分离手性分子",
+          "url": "https://www.cps-net.org.cn/Home/Content/show/id/5958.do",
+          "source": "official",
+          "auto": true
+        },
+        {
           "date": "2026-11-02",
           "title": "大语言模型的物理学取得进展",
           "url": "https://www.cps-net.org.cn/Home/Content/show/id/5936.do",
@@ -2138,6 +2194,13 @@
         }
       ],
       "updates": [
+        {
+          "date": "2026-02-12",
+          "title": "NOI冬令营2026获奖名单公示",
+          "url": "https://www.noi.cn/hjmd/mdgs/2026/2026-02-12/861337.shtml",
+          "source": "official",
+          "auto": true
+        },
         {
           "date": "2026-12-22",
           "title": "NOI冬令营2027报到通知",
@@ -4354,6 +4417,48 @@
         }
       ],
       "updates": [
+        {
+          "date": "2026-12-28",
+          "title": "速看！湖南省第七届少儿手绘地图大赛获奖名单出炉",
+          "url": "https://www.pecmnr.cn/gjbt/works-detail.html?aid=5319173",
+          "source": "official",
+          "auto": true
+        },
+        {
+          "date": "2026-12-28",
+          "title": "揭晓！第七届“美丽中国”少儿手绘地图大赛（海南赛区）获奖名单",
+          "url": "https://www.pecmnr.cn/gjbt/works-detail.html?aid=5319172",
+          "source": "official",
+          "auto": true
+        },
+        {
+          "date": "2026-12-28",
+          "title": "陕西省测绘地理信息局、陕西省自然资源厅关于公布 “美丽中国”第七届少儿手绘地图大赛获奖结果的通知",
+          "url": "https://www.pecmnr.cn/gjbt/works-detail.html?aid=5319170",
+          "source": "official",
+          "auto": true
+        },
+        {
+          "date": "2026-12-28",
+          "title": "2026年黑龙江省国家版图知识竞赛获奖名单公布啦......",
+          "url": "https://www.pecmnr.cn/gjbt/works-detail.html?aid=5319120",
+          "source": "official",
+          "auto": true
+        },
+        {
+          "date": "2026-12-28",
+          "title": "童心童趣绘版图 绿水青山展山河——“美丽中国” 第七届全国国家版图知识竞赛和少儿手绘地图大赛（广东省初赛）优秀作品展览",
+          "url": "https://www.pecmnr.cn/gjbt/works-detail.html?aid=5319117",
+          "source": "official",
+          "auto": true
+        },
+        {
+          "date": "2026-12-28",
+          "title": "关于公布“美丽中国”第七届少儿手绘地图大赛（兵团赛区）获奖名单的通知",
+          "url": "https://www.pecmnr.cn/gjbt/works-detail.html?aid=5319116",
+          "source": "official",
+          "auto": true
+        },
         {
           "date": "2026-12-03",
           "title": "浙江省自然资源厅关于公布第七届少儿手绘地图大赛（浙江赛区）获奖名单的通知",
